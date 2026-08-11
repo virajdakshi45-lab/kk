@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MyLauncher</string>
+    <string name="app_drawer_search_hint">Search apps</string>
+    <string name="settings_title">Launcher Settings</string>
+</resources>
